@@ -1,0 +1,18 @@
+Name: Ali
+Age: 20
+Math: 75
+Python: 80
+Average: 77.5
+----------------------
+Name: Ahmed
+Age: 21
+Math: 90
+Python: 85
+Average: 87.5
+----------------------
+Name: Aisha
+Age: 19
+Math: 65
+Python: 70
+Average: 67.5
+----------------------
